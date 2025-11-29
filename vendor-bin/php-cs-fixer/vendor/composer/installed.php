@@ -1,0 +1,56 @@
+<?php return array(
+    'root' => array(
+        'name' => '__root__',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '9567d28ab1560749b0c23a32f0cd5c844a443732',
+        'type' => 'library',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => true,
+    ),
+    'versions' => array(
+        '__root__' => array(
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '9567d28ab1560749b0c23a32f0cd5c844a443732',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'friendsofphp/php-cs-fixer' => array(
+            'dev_requirement' => true,
+            'replaced' => array(
+                0 => 'v3.91.0',
+            ),
+        ),
+        'kubawerlos/php-cs-fixer-custom-fixers' => array(
+            'pretty_version' => 'v3.35.1',
+            'version' => '3.35.1.0',
+            'reference' => '2a35f80ae24ca77443a7af1599c3a3db1b6bd395',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../kubawerlos/php-cs-fixer-custom-fixers',
+            'aliases' => array(),
+            'dev_requirement' => true,
+        ),
+        'nextcloud/coding-standard' => array(
+            'pretty_version' => 'v1.4.0',
+            'version' => '1.4.0.0',
+            'reference' => '8e06808c1423e9208d63d1bd205b9a38bd400011',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../nextcloud/coding-standard',
+            'aliases' => array(),
+            'dev_requirement' => true,
+        ),
+        'php-cs-fixer/shim' => array(
+            'pretty_version' => 'v3.91.0',
+            'version' => '3.91.0.0',
+            'reference' => '0c1c5727a4166d561c85bc698b4f78840f125ce9',
+            'type' => 'application',
+            'install_path' => __DIR__ . '/../php-cs-fixer/shim',
+            'aliases' => array(),
+            'dev_requirement' => true,
+        ),
+    ),
+);

@@ -31,7 +31,7 @@ use OCP\Util;
 class Application extends App implements IBootstrap {
 
 	public const APP_ID = 'integration_excalidraw';
-	public const DEFAULT_BASE_URL = 'https://excalidraw.com';
+	public const DEFAULT_BASE_URL = 'https://excalidraw.loket.site';
 
 	/**
 	 * Constructor
